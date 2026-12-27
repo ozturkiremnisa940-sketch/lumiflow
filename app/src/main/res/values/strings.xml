@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LumiFlow</string>
+    <string name="app_subtitle">Mikro-Alışkanlık &amp; Enerji Denge Asistanı</string>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_focus">Odak</string>
+    <string name="nav_breaks">Molalar</string>
+    <string name="nav_tasks">Görevler</string>
+    <string name="nav_trends">Trendler</string>
+    <string name="csv_copied">Haftalık veriler CSV olarak panoya kopyalandı.</string>
+    <string name="csv_share_title">LumiFlow Haftalık Rapor (CSV)</string>
+    <string name="splash_welcome_badge">Sakin Odak &amp; Yumuşak Ritim</string>
+    <string name="splash_image_desc">Lumi mor tilki maskotu pastel evinde karşılama görseli</string>
+    <string name="splash_tap_to_enter">Devam etmek için dokun</string>
+</resources>
