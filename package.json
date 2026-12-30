@@ -1,0 +1,10 @@
+{
+  "name": "lumiflow-web",
+  "version": "1.0.0",
+  "description": "LumiFlow web interface and local development server",
+  "private": true,
+  "scripts": {
+    "dev": "node web/server.js",
+    "start": "node web/server.js"
+  }
+}

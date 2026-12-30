@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LumiFlow — Sakin Odak &amp; Ritim</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Navigation Rail -->
+    <aside class="nav-rail" aria-label="Ana menü">
+      <div class="brand">
+        <div class="brand-badge" id="brand-badge"></div>
+        <div>
+          <div class="brand-title">LumiFlow</div>
+          <div class="brand-sub">Sakin Odak &amp; Ritim</div>
+        </div>
+      </div>
+
+      <nav class="nav-items" id="desktop-nav">
+        <button class="nav-btn active" data-tab="HOME">
+          <span class="nav-icon">🏡</span>
+          <span>Ana Sayfa</span>
+        </button>
+        <button class="nav-btn" data-tab="FOCUS">
+          <span class="nav-icon">🎯</span>
+          <span>Odak</span>
+        </button>
+        <button class="nav-btn" data-tab="BREAKS">
+          <span class="nav-icon">🌬️</span>
+          <span>Molalar</span>
+        </button>
+        <button class="nav-btn" data-tab="TASKS">
+          <span class="nav-icon">✅</span>
+          <span>Görevler</span>
+        </button>
+        <button class="nav-btn" data-tab="TRENDS">
+          <span class="nav-icon">📈</span>
+          <span>Trendler</span>
+        </button>
+      </nav>
+
+      <div class="rail-footer">
+        <div class="pill-stat">
+          <span>✨ Seviye <strong id="rail-level">1</strong></span>
+          <span id="rail-xp">0 XP</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="top-bar">
+        <div>
+          <h1 class="greeting" id="greeting-title">Merhaba!</h1>
+          <p class="greeting-sub" id="time-slot-label">Bugün ritmini nazikçe kuralım.</p>
+        </div>
+        <div class="top-pills">
+          <span class="chip chip-gold">🔥 <span id="top-streak">1</span> Gün Seri</span>
+          <span class="chip chip-mint">⏱️ <span id="top-focus-mins">0</span> dk Odak</span>
+        </div>
+      </header>
+
+      <!-- TAB: HOME -->
+      <section class="tab-panel active" id="tab-HOME">
+        <div class="grid-two">
+          <div class="card mascot-stage-card" id="mascot-stage">
+            <div class="stage-header">
+              <span class="chip chip-purple" id="home-theme-badge">🏡 Lavanta Oda</span>
+              <span class="chip chip-soft" id="lumi-mood-badge">🌿 Sakin &amp; Dengeli</span>
+            </div>
+
+            <div class="decor-strip" id="decor-strip"></div>
+
+            <div class="mascot-avatar-wrap" id="mascot-avatar-wrap">
+              <button class="mascot-avatar" id="mascot-avatar-btn" title="Lumi'yi sev!">
+                <div class="mascot-3d-host" id="mascot-3d-host"></div>
+              </button>
+              <div class="mascot-name-row">
+                <strong id="mascot-name-display">Lumi</strong>
+                <span class="level-tag" id="mascot-level-tag">Sv. 1</span>
+              </div>
+              <p class="mascot-bubble" id="mascot-bubble">
+                Merhaba! Bugün seninle sakin ve dengeli bir akışa hazırım.
+              </p>
+            </div>
+
+            <div class="mascot-actions">
+              <button class="btn btn-primary" id="btn-pet-lumi">💜 Sev (+Mutluluk)</button>
+              <button class="btn btn-soft" id="btn-spin-lumi">🌀 Döndür</button>
+              <button class="btn btn-soft" id="btn-quick-focus">🎯 Odağa Geç</button>
+            </div>
+
+            <div class="stats-bars">
+              <div class="bar-row">
+                <div class="bar-label"><span>🍓 Tokluk</span><span id="hunger-val">80%</span></div>
+                <div class="progress-track"><div class="progress-fill fill-pink" id="hunger-bar" style="width: 80%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-label"><span>😊 Mutluluk</span><span id="happiness-val">85%</span></div>
+                <div class="progress-track"><div class="progress-fill fill-mint" id="happiness-bar" style="width: 85%"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-label"><span>✨ Deneyim (XP)</span><span id="xp-val">0 / 100</span></div>
+                <div class="progress-track"><div class="progress-fill fill-purple" id="xp-bar" style="width: 0%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-col">
+            <div class="card">
+              <h2 class="card-title">🐾 Lumi'ni Besle</h2>
+              <p class="card-sub">Odaklandıkça Lumi'ne lezzetli ikramlar ver.</p>
+              <div class="food-grid">
+                <button class="food-btn" data-food="BAMBOO">
+                  <span class="food-emoji">🎋</span>
+                  <span class="food-name">Taze Bambu</span>
+                  <span class="food-meta">+20 Tokluk · +15 XP</span>
+                </button>
+                <button class="food-btn" data-food="APPLE">
+                  <span class="food-emoji">🍎</span>
+                  <span class="food-name">Kırmızı Elma</span>
+                  <span class="food-meta">+30 Tokluk · +25 XP</span>
+                </button>
+                <button class="food-btn" data-food="GOLDEN_STRAWBERRY">
+                  <span class="food-emoji">🍓</span>
+                  <span class="food-name">Altın Çilek</span>
+                  <span class="food-meta">+45 Tokluk · +45 XP</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2 class="card-title">🎨 Maskot &amp; Oda Özelleştirme</h2>
+              <div class="form-group">
+                <label for="pet-name-input">Maskot Adı</label>
+                <div class="input-row">
+                  <input type="text" id="pet-name-input" maxlength="20" placeholder="Lumi" />
+                  <button class="btn btn-soft" id="btn-save-name">Kaydet</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Hayvan Seç</label>
+                <div class="pill-grid" id="animal-picker"></div>
+              </div>
+
+              <div class="form-group">
+                <label>Oda Teması</label>
+                <div class="pill-grid" id="theme-picker"></div>
+              </div>
+
+              <div class="form-group">
+                <label>Oda Dekorasyonu</label>
+                <div class="pill-grid" id="decor-picker"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: FOCUS -->
+      <section class="tab-panel" id="tab-FOCUS">
+        <div class="grid-two">
+          <div class="card timer-card">
+            <div class="stage-header">
+              <span class="chip chip-purple" id="rhythm-badge">Dengeli Ritim · 25 / 5</span>
+              <button class="btn-link" id="btn-eye-rest-2020">👀 20-20-20 Göz Molası</button>
+            </div>
+
+            <div class="timer-goal-box">
+              <label for="focus-goal-input">Şu Anki Odak Hedefin</label>
+              <input type="text" id="focus-goal-input" placeholder="Örn: Sunum slaytlarını tamamla" />
+            </div>
+
+            <div class="timer-ring-wrap">
+              <div class="timer-display" id="timer-display">25:00</div>
+              <div class="timer-mode-sub" id="timer-status-text">Hazır — Başlamak için dokun</div>
+            </div>
+
+            <div class="timer-controls">
+              <button class="btn btn-primary btn-lg" id="btn-timer-toggle">▶ Başlat</button>
+              <button class="btn btn-soft" id="btn-timer-reset">↺ Sıfırla</button>
+              <button class="btn btn-mint" id="btn-timer-complete">✓ Seansı Tamamla</button>
+            </div>
+
+            <div class="rhythm-modes" id="rhythm-modes">
+              <button class="rhythm-btn" data-mode="GENTLE">
+                <strong>🌿 Yumuşak</strong>
+                <span>15 / 5 dk</span>
+              </button>
+              <button class="rhythm-btn active" data-mode="BALANCED">
+                <strong>⚖️ Dengeli</strong>
+                <span>25 / 5 dk</span>
+              </button>
+              <button class="rhythm-btn" data-mode="DEEP_FLOW">
+                <strong>🔥 Derin Akış</strong>
+                <span>45 / 10 dk</span>
+              </button>
+            </div>
+
+            <div class="custom-mins-row">
+              <label for="custom-mins-input">Özel Süre (dk):</label>
+              <input type="number" id="custom-mins-input" min="1" max="120" value="25" />
+              <button class="btn btn-soft" id="btn-apply-custom-mins">Uygula</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">🧭 Enerji &amp; Odak Check-In</h2>
+            <p class="card-sub">Şu anki durumunu işaretle, Lumi sana en uygun ritmi önersin.</p>
+
+            <div class="checkin-block">
+              <label>Enerji Seviyen: <strong id="energy-val-label">3 / 5</strong></label>
+              <div class="scale-row" id="energy-scale"></div>
+            </div>
+
+            <div class="checkin-block">
+              <label>Odak Seviyen: <strong id="focus-val-label">3 / 5</strong></label>
+              <div class="scale-row" id="focus-scale"></div>
+            </div>
+
+            <button class="btn btn-primary btn-full" id="btn-submit-checkin">Ritmi Öner &amp; Uygula</button>
+
+            <div class="lumi-advice-box" id="lumi-advice-box">
+              Zihnin dengeli bir akışa hazır! 25 dakikalık sakin bir blok ve ardından 5 dakikalık tazeleyici mola harika gider.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: BREAKS -->
+      <section class="tab-panel" id="tab-BREAKS">
+        <div class="card">
+          <h2 class="card-title">🌬️ Rehberli Mikro Molalar</h2>
+          <p class="card-sub">Kısa bir nefes veya esneme molası zihnini hızla tazeler.</p>
+
+          <div class="breaks-grid">
+            <div class="break-card">
+              <div class="break-emoji">🌬️</div>
+              <h3>4-7-8 Sakin Nefes</h3>
+              <p>4 sn burundan al · 7 sn tut · 8 sn yavaşça ver</p>
+              <span class="chip chip-soft">45 saniye</span>
+              <button class="btn btn-primary btn-full" data-break="BREATHING">Molayı Başlat</button>
+            </div>
+
+            <div class="break-card">
+              <div class="break-emoji">🧘</div>
+              <h3>Omuz &amp; Boyun Gevşetme</h3>
+              <p>Omuzları geriye yuvarla, boynu nazikçe esnet</p>
+              <span class="chip chip-soft">60 saniye</span>
+              <button class="btn btn-primary btn-full" data-break="STRETCH">Molayı Başlat</button>
+            </div>
+
+            <div class="break-card">
+              <div class="break-emoji">👀</div>
+              <h3>Uzak Nokta Göz Dinlendirme</h3>
+              <p>Ekrandan uzaklaş, en az 6 metre uzağa odaklan</p>
+              <span class="chip chip-soft">45 saniye</span>
+              <button class="btn btn-primary btn-full" data-break="EYE_REST">Molayı Başlat</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: TASKS -->
+      <section class="tab-panel" id="tab-TASKS">
+        <div class="grid-two">
+          <div class="card">
+            <h2 class="card-title">✅ Mini Görevler</h2>
+            <p class="card-sub">Büyük hedefleri küçük, yönetilebilir adımlara böl.</p>
+
+            <form class="input-row" id="task-form">
+              <input type="text" id="new-task-input" placeholder="Yeni mini görev ekle..." required />
+              <button type="submit" class="btn btn-primary">Ekle</button>
+            </form>
+
+            <div class="filter-row" id="task-filters">
+              <button class="chip-btn active" data-filter="ALL">Tümü</button>
+              <button class="chip-btn" data-filter="ACTIVE">Aktif</button>
+              <button class="chip-btn" data-filter="DONE">Tamamlanan</button>
+              <button class="btn-link" id="btn-clear-done">Tamamlananları Temizle</button>
+            </div>
+
+            <ul class="task-list" id="task-list"></ul>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">🎯 Günlük Odak Hedefi</h2>
+            <p class="card-sub">Günde kaç saat odaklanmayı hedefliyorsun?</p>
+
+            <div class="goal-hours-row" id="goal-hours-row">
+              <button class="scale-btn" data-hours="1">1 sa</button>
+              <button class="scale-btn active" data-hours="2">2 sa</button>
+              <button class="scale-btn" data-hours="3">3 sa</button>
+              <button class="scale-btn" data-hours="4">4 sa</button>
+              <button class="scale-btn" data-hours="6">6 sa</button>
+            </div>
+
+            <div class="bar-row" style="margin-top: 18px;">
+              <div class="bar-label">
+                <span>Bugünkü İlerleme</span>
+                <span id="daily-goal-text">0 / 120 dk</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill fill-purple" id="daily-goal-bar" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: TRENDS -->
+      <section class="tab-panel" id="tab-TRENDS">
+        <div class="stats-summary-grid">
+          <div class="card stat-tile">
+            <span class="stat-label">Toplam Odak</span>
+            <strong class="stat-number" id="trend-total-mins">0 dk</strong>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-label">Tamamlanan Seans</span>
+            <strong class="stat-number" id="trend-sessions">0</strong>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-label">Tamamlanan Mola</span>
+            <strong class="stat-number" id="trend-breaks">0</strong>
+          </div>
+          <div class="card stat-tile">
+            <span class="stat-label">Lumi Seviyesi</span>
+            <strong class="stat-number" id="trend-level">Sv. 1</strong>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 16px;">
+          <h2 class="card-title">🏅 Rozetler</h2>
+          <p class="card-sub">Odaklandıkça ve molalarını ihmal etmedikçe yeni rozetler açılır.</p>
+          <div class="badges-grid" id="badges-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" id="mobile-nav" aria-label="Alt menü">
+      <button class="nav-btn active" data-tab="HOME"><span>🏡</span><small>Ana Sayfa</small></button>
+      <button class="nav-btn" data-tab="FOCUS"><span>🎯</span><small>Odak</small></button>
+      <button class="nav-btn" data-tab="BREAKS"><span>🌬️</span><small>Molalar</small></button>
+      <button class="nav-btn" data-tab="TASKS"><span>✅</span><small>Görevler</small></button>
+      <button class="nav-btn" data-tab="TRENDS"><span>📈</span><small>Trendler</small></button>
+    </nav>
+  </div>
+
+  <!-- Calm Night Micro-Break Overlay -->
+  <div class="night-overlay hidden" id="break-overlay" role="dialog" aria-modal="true">
+    <div class="night-card">
+      <div class="night-emoji" id="overlay-break-emoji">🌬️</div>
+      <h2 id="overlay-break-title">4-7-8 Sakin Nefes</h2>
+      <p class="night-sub" id="overlay-break-sub">4 sn burundan al · 7 sn tut · 8 sn yavaşça ver</p>
+      <div class="night-timer" id="overlay-break-timer">00:45</div>
+      <div class="night-step" id="overlay-break-step">Burundan 4 saniye yumuşakça nefes al</div>
+      <div class="night-actions">
+        <button class="btn btn-primary" id="btn-finish-break-early">Tamamla (+10 XP)</button>
+        <button class="btn btn-night-ghost" id="btn-close-break">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Snackbar -->
+  <div class="snackbar hidden" id="snackbar"></div>
+
+  <script src="/mascot3d.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
